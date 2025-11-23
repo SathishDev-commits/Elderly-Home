@@ -1,20 +1,53 @@
 @import "tailwindcss";
 
-/* global.css */
-
 :root {
+  /* Main brand */
   --color-primary: #2439bf;
-  --color-primary-light: #4b5dff;
-  --color-primary-dark: #18278a;
+  --color-primary-dark: #1a2aa0;
+  --color-primary-darker: #151f7f;
+
+  /* Header theme – PREMIUM gradient based on primary */
+  --color-header-bg-start: #e6ebff;  /* lighter tint of primary */
+  --color-header-bg-end: #c2d1ff;    /* slightly deeper tint */
+  --color-header-border: #bcc8ff;
+  --color-header-mobile-bg: #f4f6ff;
+}
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+/* Helper classes using the theme */
+.bg-header {
+  /* gradient instead of flat color */
+  background: linear-gradient(
+    90deg,
+    var(--color-header-bg-start),
+    var(--color-header-bg-end)
+  );
 }
 
-/* Optional helpers */
-.bg-primary {
-  background-color: var(--color-primary);
+.border-header {
+  border-color: var(--color-header-border);
+}
+
+.bg-header-mobile {
+  background-color: var(--color-header-mobile-bg);
 }
 
 .text-primary {
   color: var(--color-primary);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-primary-dark {
+  background-color: var(--color-primary-dark);
+}
+
+.bg-primary-darker {
+  background-color: var(--color-primary-darker);
 }
 
 .border-primary {
