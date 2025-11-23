@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* global.css */
+
+:root {
+  --color-primary: #2439bf;
+  --color-primary-light: #4b5dff;
+  --color-primary-dark: #18278a;
+}
+
+/* Optional helpers */
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.border-primary {
+  border-color: var(--color-primary);
+}
